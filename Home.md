@@ -1,4 +1,4 @@
-# IGX portable
+# IGX Portable
 ### Pure Data patches for microtonal and algorithmic composition.
 
 Module patches are divided more or less into four categories:
