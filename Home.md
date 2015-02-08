@@ -5,7 +5,7 @@ Module patches are divided more or less into four categories:
 
 * **main-** modules include tuning systems and metronomes. All other modules require
 * at least one main module to be open to work.
-* **seq- **modules include various note generators  
+* **seq-** modules include various note generators  
 * **synth-**  modules are sound generators from synthesizers to samplers that get their input from seq and main modules.
 * **instrument**- modules are sound generators which get their input from external midi messages.
 
