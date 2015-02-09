@@ -1,6 +1,9 @@
 # IGX Portable
 ### Pure Data patches for microtonal and algorithmic composition.
 
+Patches are created in a Linux version of PD-Extended and 
+should work in extended versions of all platforms.
+
 Module patches are divided more or less into five categories:
 
 * **main-** modules include tuning systems and metronomes. All other modules require at least one main module to be open to work.
